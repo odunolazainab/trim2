@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRIM2</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+        }
+        
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            background-color: #f8f8f8;
+        }
+        .logo {
+            font-weight: bold;
+            font-size: 20px;
+        }
+        
+        nav a {
+            color: black;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        
+        main {
+            padding:  20px;
+        }
+        h1 {
+            margin: 30px 10px;
+        }
+         main {
+            padding: 20px;
+            background-color: white;
+            text-align: center;
+        }
+        main p {
+            font-size: 18px;
+            color: #555;
+            margin-top: 10px;
+        }
+        .image-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin: 40px 0;
+        }
+         .image-box {
+            flex: 300px;
+            text-align: center;
+            background-color: #f9f9f9;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 2px 2px 5px gray;
+        }
+        .image-box img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+        
+        .image-box p {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        
+        @media (max-width: 480px) {
+            .image-box img {
+                height: 180px;
+            }
+            
+            header {
+                flex-direction: column;
+                gap: 10px;
+            }
+            
+            nav a {
+                margin: 0 10px;
+            }
+        }
+        
+        @media (min-width: 768px) and (max-width: 1023px) {
+            .image-box {
+                flex: 1 1 45%;
+            }
+        }
+        .contact-section {
+            background-color: gray;
+            padding: 50px;
+            text-align: center;
+        }
+        
+        .contact-section h2 {
+            margin-bottom: 30px;
+        }
+        
+        .contact-details p {
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+        
+        .contact-details strong {
+            font-weight: bold;
+        }
+        
+        .quote-button {
+            display: inline-block;
+            background-color: brown;
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+        
+        .quote-button:hover {
+            background-color: saddlebrown;
+        }
+    </style>
+</head>
+<body>
+    <body>
+    <header>
+        <div class="logo">TRIM2</div>
+        <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="#">Portfolio</a>
+        <a href="#">Pages</a>
+        <a href="#">Services</a>
+        </nav>
+    </header>
+        <main>
+        <h1>Welcome to TRIM2</h1>
+        <p>Custom Kitchen Cabinets, Wardrobes & TV Stands</p>
+    </main>
+        <div class="image-container">
+            <div class="image-box">
+             <img src="kitchen.jpg" alt="Kitchen cabinet">
+             <p>Kitchen cabinets</p>
+        </div>
+       <div class="image-box">
+        <img src="sitting.jpg" alt="sitting room">
+        <p>Sitting room</p>
+        </div>
+        <div class="image-box">
+        <img src="wall.jpg" alt="wall">
+        <p >Wardrobes</p>
+        </div>
+    </div>
+    <div class="contact-section">
+        <h2>Contact Us</h2>
+        
+        <div class="contact-details">
+            <p><strong>📞 Phone:</strong> 08168033023</p>
+            <p><strong>✉️ Email:</strong> akinolarajiquadri@gmail.com</p>
+            <p><strong>📍 Location:</strong>Oyo State, Nigeria</p>
+        </div>
+        
+        <a href="#" class="quote-button">Get a Free Quote</a>
+    </div>
+</body>
+</html>
